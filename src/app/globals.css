@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --ewa-green: #1f5135;
+  --ewa-green-deep: #143723;
+  --ewa-green-soft: #2a6644;
+  --ewa-orange: #e8732a;
+  --ewa-orange-deep: #c95b17;
+  --ewa-cream: #fff6e9;
+  --ewa-cream-card: #fffdf9;
+  --ewa-cream-muted: #f5e8d3;
+  --ewa-ink: #1e241f;
+  --ewa-ink-muted: #525952;
+}
+
+@theme inline {
+  --color-ewa-green: var(--ewa-green);
+  --color-ewa-green-deep: var(--ewa-green-deep);
+  --color-ewa-orange: var(--ewa-orange);
+  --color-ewa-cream: var(--ewa-cream);
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--ewa-cream);
+  color: var(--ewa-ink);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(232, 115, 42, 0.08), transparent 38%),
+    radial-gradient(circle at 88% 15%, rgba(31, 81, 53, 0.07), transparent 42%);
+  background-attachment: fixed;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+/* Custom subtle scrollbars for the chat panel */
+.ewa-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ewa-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ewa-scroll::-webkit-scrollbar-thumb {
+  background: rgba(31, 81, 53, 0.22);
+  border-radius: 9999px;
+}
+
+.ewa-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(31, 81, 53, 0.4);
+}
